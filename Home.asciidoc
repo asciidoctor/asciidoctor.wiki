@@ -2,4 +2,4 @@ Welcome to the Asciidoctor wiki!
 
 == Toolchain integrations
 
-* link:Convert-Asciidoc-to-Docbook-for-use-with-Publican[Convert AsciiDoc to DocBook for use with Publican]
+* link:wiki/Convert-Asciidoc-to-Docbook-for-use-with-Publican[Convert AsciiDoc to DocBook for use with Publican]
