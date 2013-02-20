@@ -1,0 +1,19 @@
+Publican expects certain structural rules to be followed in order to be able to build outputs with it. These expectations differ depending on whether you want to produce an article, book, or bookset. Booksets are pretty uncommon, so I won't be testing them at this point. This document will provide some notes about how to get from Asciidoc to Publican-built output for articles and books.
+
+= Articles
+. Convert your Asciidoc to a Docbook article using the following command:
+    asciidoc -b docbook myfile.asc
+This creates a file called `myfile.xml`.
+. Edit the document and remove the language specification from the root `<article>` node.
+. Create a Publican article with the same name as your new Docbook file (minus the extension).
+    publican create --type=article --name=myfile
+. Replace the article's main file with your converted one.
+    cp myfile.asc myfile/en-US/myfile.xml
+. Change to the main directory of the book.
+    cd myfile/
+. Build the book.
+    publican build --langs=en-US --formats=html,html-single,pdf
+. View the output, which is located in the `tmp/en-US/` directory.
+
+= Books
+TBD
