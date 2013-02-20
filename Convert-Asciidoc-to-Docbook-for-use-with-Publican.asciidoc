@@ -22,7 +22,7 @@ publican create --type=article --name=myfile
 . Replace the article's main file with your converted one.
 +
 ----
-cp myfile.asc myfile/en-US/myfile.xml
+cp myfile.asciidoc myfile/en-US/myfile.xml
 ----
 +
 
