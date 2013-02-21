@@ -4,12 +4,10 @@ Publican expects certain structural rules to be followed in order to be able to 
 
 . Convert your Asciidoc to a Docbook article using the following command.
 +
- asciidoc -b docbook myfile.asciidoc
+ asciidoc -b docbook -a nolang myfile.asciidoc
 + 
 This creates a file called `myfile.xml`.
 +
-
-. Edit the document and remove the language specification from the root `<article>` node.
 
 . Create a Publican article with the same name as your new Docbook file (minus the extension).
 +
