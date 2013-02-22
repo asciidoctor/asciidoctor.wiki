@@ -17,12 +17,13 @@ This creates a file called `myfile.xml`.
 +
 NOTE: The `-a nolang` option prevents the `lang` attribute from being set on the root node. If you are not using Publican to process your XML, you can leave this off.
 +
+
 . Create a Publican article or book with the same name as your new Docbook file (minus the extension).
 +
 .Article
 ----
  publican create --type=article --name=myfile
-....
+----
 +
 .Book
 ----
