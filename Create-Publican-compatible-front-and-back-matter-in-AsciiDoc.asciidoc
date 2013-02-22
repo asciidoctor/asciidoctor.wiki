@@ -1,7 +1,36 @@
 Publican expects certain specific front-and-back-matter formations to be present. This page will be my attempt to figure out the Asciidoc to get you there.
 
 == Overall Book Structure
-TBD
+Publican expects the book to be organized in the following manner:
+* `<book>`
+** `<bookinfo>`
+*** Title: The title of the book
+*** Subtitle: The subtitle of the book. Used in the RPM manifest.
+*** Product Name: The name of the product the book applies to
+*** Product Number: The version of the product the book applies to
+*** Edition: The edition of the book
+*** Pubsnumber: Legacy, nothing breaks if it's left out.
+*** Abstract: A short paragraph about the book. Used as the RPM's description.
+*** Corpauthor: At Red Hat, holds an image of the company logo
+*** Legal Notice
+*** Author Group: Info about the authors, editors, and other credits
+**** `<authorgroup>`
+**** `<author>`
+***** `<firstname>, <surname>, <affiliation>, <email>`
+**** `<editor>` (and other possible roles) - same contents as author
+
+** `<preface>`: This is all templates
+*** Document conventions
+*** Opportunity to provide feedback
+** Main book contents
+*** Typically one file per chapter, though there is no rule about this
+** `<appendix>` (may be more than one)
+*** `<revhistory>`: Contains one `<revision>` per publication of the book
+**** `<revision>`: Contains an ID, author, date, and a list of revisions
+** `<index>`
+
+Publican builds this structure by using `<xi:include>` statements from a main file to multiple files containing the different bits. 
+
 
 == `<bookinfo>`
 TBD
