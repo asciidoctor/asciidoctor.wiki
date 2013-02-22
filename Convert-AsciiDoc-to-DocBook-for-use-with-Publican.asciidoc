@@ -1,6 +1,5 @@
 Publican expects certain structural rules to be followed in order to be able to build outputs with it. These expectations differ depending on whether you want to produce an article, book, or bookset. Booksets are pretty uncommon, so I won't be testing them. This document will provide some notes about how to get from Asciidoc to Publican-built output for articles and books.
 
-== Articles
 
 . Convert your Asciidoc to a Docbook article or book using one of the following commands.
 +
@@ -17,7 +16,7 @@ asciidoc -d book -b docbook -a nolang myfile.asciidoc
 This creates a file called `myfile.xml`.
 +
 NOTE: The `-a nolang` option prevents the `lang` attribute from being set on the root node. If you are not using Publican to process your XML, you can leave this off.
-
++
 . Create a Publican article or book with the same name as your new Docbook file (minus the extension).
 +
 .Article
