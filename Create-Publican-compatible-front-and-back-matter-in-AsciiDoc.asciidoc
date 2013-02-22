@@ -1,5 +1,26 @@
 Publican expects certain specific front-and-back-matter formations to be present. This page will be my attempt to figure out the Asciidoc to get you there.
 
+Pushing my original work down the page, because I think I've been on the wrong path.
+
+There seems to be a file called article-docinfo.xml which is included in the doc/ directory of the Asciidoc install. I haven't found it yet on my local install, but this seems to contain the entire XML formation of the frontmatter. Here it is on Github: http://code.google.com/p/asciidoc/source/browse/doc/article-docinfo.xml?r=0f14cc38d16230271c4c5c3ce22566b557a9ebf8
+
+It is missing the `<bookinfo>` bit, and includes the revision histsory at the beginning instead of the end of the book, but it's a start. It seems like it would need to be hand-crafted per book. This is not ideal, because the current equivalent files are internationalized and this work would need to be done again. 
+
+Anyway it appears that you use this file by copying it to the same place where your .asciidoc file is, and calling it the same name as your file, postfixed by `_docinfo.xml`. So if your file was called `mybook.asciidoc`, you would copy the docinfo file to `mybook_docinfo.xml` and Asciidoc would pick it up automatically.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 == Overall Book Structure
 
 Publican expects the book to be organized in the following manner:
