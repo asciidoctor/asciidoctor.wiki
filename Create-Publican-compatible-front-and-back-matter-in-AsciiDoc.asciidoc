@@ -1,14 +1,14 @@
-Create Publican-Compatible Front and Back Matter in AsciiDoc
-===============================================================
-Misty Stanley-Jones <misty@redhat.com>
-
 Publican expects certain specific front-and-back-matter formations to be present. This page will be my attempt to figure out the Asciidoc to get you there.
 
 == Overall Book Structure
+TBD
 
 == `<bookinfo>`
 TBD
+
 == `<authorinfo>`
 TBD
+
 == `<revhistory>`
 TBD
+
