@@ -32,6 +32,8 @@ Publican expects the book to be organized in the following manner:
 
 Publican builds this structure by using `<xi:include>` statements from a main file to multiple files containing the different bits. 
 
+I want to figure out the Asciidoc which will get the right result for each section, when converting from Asciidoc to Docbook using Asciidoctor.
+
 
 == `<bookinfo>`
 TBD
