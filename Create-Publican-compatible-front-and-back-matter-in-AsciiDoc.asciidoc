@@ -1,7 +1,9 @@
 Publican expects certain specific front-and-back-matter formations to be present. This page will be my attempt to figure out the Asciidoc to get you there.
 
 == Overall Book Structure
+
 Publican expects the book to be organized in the following manner:
+
 * `<book>`
 ** `<bookinfo>`
 *** Title: The title of the book
@@ -18,7 +20,6 @@ Publican expects the book to be organized in the following manner:
 **** `<author>`
 ***** `<firstname>, <surname>, <affiliation>, <email>`
 **** `<editor>` (and other possible roles) - same contents as author
-
 ** `<preface>`: This is all templates
 *** Document conventions
 *** Opportunity to provide feedback
