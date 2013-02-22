@@ -1,0 +1,10 @@
+Publican expects certain specific front-and-back-matter formations to be present. This page will be my attempt to figure out the Asciidoc to get you there.
+
+= Overall Book Structure
+
+= `<bookinfo>`
+TBD
+= `<authorinfo>`
+TBD
+= `<revhistory>`
+TBD
