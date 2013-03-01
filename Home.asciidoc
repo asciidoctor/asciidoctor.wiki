@@ -1,6 +1,6 @@
 Welcome to the Asciidoctor wiki!
 
-To see been changed in each release of Asciidoctor, refer to the link:wiki/CHANGELOG[CHANGELOG].
+To see what's new and noteworthy in Asciidoctor, refer to the link:wiki/CHANGELOG[CHANGELOG].
 
 == Toolchain integrations
 
