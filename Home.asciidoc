@@ -1,5 +1,7 @@
 Welcome to the Asciidoctor wiki!
 
+To see been changed in each release of Asciidoctor, refer to the link:wiki/CHANGELOG[CHANGELOG].
+
 == Toolchain integrations
 
 * link:wiki/Convert-Asciidoc-to-Docbook-for-use-with-Publican[Convert AsciiDoc to DocBook for use with Publican]
