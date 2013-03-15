@@ -4,7 +4,7 @@ This page explains how to insert sequential blank lines in the output of an Asci
 
 According the http://asciidoc.org/userguide.html#_line_breaks[Line Breaks] section in the AsciiDoc User Guide, a space followed by a plus at the end of the line inserts a hard line break. In HTML output, the hard line break is rendered as a +<br>+ tag.
 
-You might assume, then, that you can create sequential line breaks using the following source:
+You might assume, then, that you can create sequential line breaks using the line break markup on a line by itself:
 
 ----
  +
