@@ -5,6 +5,7 @@ To see what's new and noteworthy in Asciidoctor, refer to the link:wiki/CHANGELO
 == Toolchain integrations
 
 * link:wiki/Convert-Asciidoc-to-Docbook-for-use-with-Publican[Convert AsciiDoc to DocBook for use with Publican]
+* link:wiki/Create-Publican-compatible-front-and-back-matter-in-AsciiDoc[Create Publican-compatible front and back matter in AsciiDoc]
 
 == Tips and tricks
 
