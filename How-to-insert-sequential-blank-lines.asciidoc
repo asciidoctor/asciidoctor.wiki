@@ -102,7 +102,7 @@ Now you can type:
 {blank}
 ----
 
-Voila! You get the same output as when using empty directly.
+Voila! You get the same output as when using `{empty} +`.
 
 == Blank lines using a verse
 
