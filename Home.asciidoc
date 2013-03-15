@@ -5,3 +5,7 @@ To see what's new and noteworthy in Asciidoctor, refer to the link:wiki/CHANGELO
 == Toolchain integrations
 
 * link:wiki/Convert-Asciidoc-to-Docbook-for-use-with-Publican[Convert AsciiDoc to DocBook for use with Publican]
+
+== Tips and tricks
+
+* link:wiki/How-to-insert-sequential-blank-lines[How to insert sequential blank lines]
