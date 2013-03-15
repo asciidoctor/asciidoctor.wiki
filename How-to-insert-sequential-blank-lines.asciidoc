@@ -93,7 +93,7 @@ That gives you exactly the output you want:
 
 If you want to make the source more semantic, you can define an attribute to serve as an alias for a blank line:
 
- :blank: {empty} +
+ :blank: pass:[ +]
 
 Now you can type:
 
