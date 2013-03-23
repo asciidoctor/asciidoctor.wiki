@@ -8,6 +8,7 @@ If there is a page missing below, look for it in the link:wiki/_pages[index of p
 
 * link:wiki/Convert-Asciidoc-to-Docbook-for-use-with-Publican[Convert AsciiDoc to DocBook for use with Publican]
 * link:wiki/Create-Publican-compatible-front-and-back-matter-in-AsciiDoc[Create Publican-compatible front and back matter in AsciiDoc]
+* https://community.jboss.org/wiki/TheHolyGrailAsciiDocOnGitHubToDocBookTrain[The Holy Grail: AsciiDoc on GitHub Wiki to DocBook Toolchain]
 * https://gist.github.com/mojavelinux/4708592[A script for converting Textile to AsciiDoc]
 
 == Tips and tricks
