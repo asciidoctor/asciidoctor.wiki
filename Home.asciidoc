@@ -15,3 +15,7 @@ If there is a page missing below, look for it in the link:wiki/_pages[index of p
 
 - link:wiki/How-to-insert-sequential-blank-lines[How to insert sequential blank lines]
 - link:wiki/How-to-set-the-background-color-of-a-table-cell[How to set the background color of a table cell]
+
+== Development
+
+- link:wiki/New-syntax-design[New syntax design]
