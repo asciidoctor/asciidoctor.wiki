@@ -15,14 +15,24 @@ http://github.com/asciidoctor/asciidoctor/wiki/New-syntax-design[This wiki page]
 
 == Backends
 
-.*What backends are being built?*
-_Summary:_ +
-_Status:_ +
-_Issue #(s):_
+.*Complete, in-progress, and future backend inventory*
+_Summary:_ Other than deck.js, what backends are available for Asciidoctor? +
+_Status:_ In discussion +
+_Issue #(s):_ http://github.com/asciidoctor/asciidoctor/issues/113[113], http://github.com/asciidoctor/asciidoctor/issues/242[242]
 
-.*deck.js*
-_Summary:_ +
-_Status:_ +
+. What backends are available for Asciidoctor?
+.. deck.js
+.. HTML5
+.. DocBook
+. Are there additional backends currently being developed?
+.. http://github.com/asciidoctor/asciidoctor/issues/113[PDF]
+. Are there any stalled backends?
+. Are there any backends the community is interested in developing in the future?
+.. http://github.com/asciidoctor/asciidoctor/issues/242[New HTML5 backend] to replace AsciiDoc default. Possible names: semhtml5, html5-sem
+
+.*Example of a deck.js presentation create with Asciidoctor*
+_Summary:_ Are there any known Asciidoctor produced deck.js presentations we can show as an example on the website/documentation? +
+_Status:_ In discussion +
 _Issue #(s):_
 
 == Integrations
@@ -39,6 +49,15 @@ _Summary:_ +
 _Status:_ +
 _Issue #(s):_
 
+.*Create a Debian package*
+_Summary:_ Create a DEB package for Asciidoctor for installation on Debian and other Debian distros such as Ubuntu and Mint. +
+_Status:_ Unknown +
+_Issue #(s):_ https://github.com/asciidoctor/asciidoctor/issues/216[216]
+
+Alex Soto suggested using http://github.com/jordansissel/fpm/wiki/ConvertingGems[FPM] to build an Asciidoctor package.
+
+An http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=703528[issue report] for Asciidoctor was submitted to Debian. How do we determine the status of the the request?
+
 == Plugins
 
 .*gradle-plugin*
@@ -53,23 +72,49 @@ _Issue #(s):_
 
 == Styles
 
-.*stylesheet factory*
-_Summary:_ +
-_Status:_ +
+.*Complete, in-progress and future stylesheet inventory*
+_Summary:_ What stylesheets are available for Asciidoctor's HTML output? +
+_Status:_ In discussion +
 _Issue #(s):_
+
+. What stylesheets are available for Asciidoctor?
+.. Asciidoctor
+.. Foundation
+.. Foundation (Potion)
+.. Foundation (Lime)
+.. Iconic
+.. Riak
+.. Golo
+.. Read the Docs
+.. Maker
+.. Colony
+.. Rubygems 
++
+The themes listed above can be previewed http://themes.asciidoctor.org/preview/[here].
++
+. Are there additional stylesheets currently being developed?
+. Are there any stalled stylesheets?
+. Are there any styles the community is interested in developing in the future?
+
+NOTE: There is currently little documentation regarding the existence of the default and these included stylesheets.
 
 == Tools
 
-.*What tools support AsciiDoc or Asciidoctor?*
-_Summary:_ +
-_Status:_ +
+.*Inventory of tools that support AsciiDoc or Asciidoctor*
+_Summary:_ What tools can use and/or support AsciiDoc or Asciidoctor online and locally?+
+_Status:_ In discussion+
 _Issue #(s):_
+
+What tools can use and/or support AsciiDoc or Asciidoctor?
+
+. GitHub
+. Gist
 
 What are support criteria or requirements?
 
 How will we represent these?
 
-.*guard*
+.*Guard*
 _Summary:_ +
 _Status:_ +
 _Issue #(s):_
@@ -90,11 +135,8 @@ Replace the ReadMe content with more timely information.
 Suggestions include:
 
 * Top three benefits of Asciidoctor
-
 * New and upgraded feature announcements and information
-
 * Documentation spotlights: Showcase how to use a feature/syntax and/or helpful tips and tricks
-
 * Usecase explorations: How people are using AsciiDoc/Asciidoctor
 
 .*Documentation page layout update*
@@ -130,16 +172,20 @@ A page for:
 
 * FAQs?
 
+* Theme showcase?
+
 == General Content
 
-.*What is Asciidoctor's logline?*
-_Summary:_ +
-_Status:_ +
+.*Determine and write a logline for Asciidoctor*
+_Summary:_ A logline is a one sentence description of the project. 
+Think of it as the most powerful but most concise point of the project that you would say to someone as the doors of an elevator closed between you. 
+Will they be interested enough from that one sentence to look up the project online afterwards?
+_Status:_ In discussion +
 _Issue #(s):_
 
-.*What are the top 3 benefits of Asciidoctor?*
-_Summary:_ +
-_Status:_ +
+.*Determine and write the top three benefits of Asciidoctor*
+_Summary:_ What are the benefits of using Asciidoctor? Determining and refining the main benefits of the project will help potential users quickly determine if the project will help them. Clarifying these benefits will also help users and developers explain the project to other people. +
+_Status:_ In discussion +
 _Issue #(s):_
 
 == Documentation
@@ -172,7 +218,6 @@ _Issue #(s):_
 During the process of converting ReadMe and rdoc content to the webpage, it became evident that:
 
 . Some content in the ReadMe was out-of-date
-
 . There were numerous usage scenarios that were not documented at all or lacked a great deal of detail
 
 What syntax, features, installation instructions, usage, etc. documentation/how-to's/tutorials for the Asciidoctor are missing, incomplete, or out-of-date?
@@ -180,26 +225,22 @@ What syntax, features, installation instructions, usage, etc. documentation/how-
 Missing ReadMe information:
 
 . General instructions for how to use and create backends
-
 . Basic usage instructions for using Guard
 
 Documentation missing from the website:
 
 . General backend instructions
-
 . deck.js
-
 . Maven plugin 
-
 . Gradle plugin
-
 . Java integration
-
 . How Asciidoctor/AsciDoc differs from Markup
-
+. Fedora rpm package process and usage
 . Bug reporting and feature request guidelines
-
 . Contribution/pull request guidelines
+. Custom stylesheet creation
+. Custom and included stylesheet usage
+. Descriptions of default and included stylesheets
 
 .*General backend usage instructions are missing from the backends' ReadMe*
 _Summary:_ There are no clear instructions for how to use backends. +
@@ -227,17 +268,30 @@ The backends' ReadMe needs to be updated with the following information:
 == News
 
 .*Asciidoctor news submissions and curation*
-_Summary:_ +
+_Summary:_ How do we present the latest happenings in the Asciidoctor community? +
 _Status:_ +
 _Issue #(s):_
 
-Is this in the blog posts? 
+What would be the best/most appropriate ways to present news such as new features, code updates, patches, documentation, collateral, events, outside publicity, etc.
 
-Is this separate? 
+News channels include:
 
-How much on front page?
+* Blog posts
+* Mailing list/Forum
+* IRC
+* GitHub
+* Twitter
+* G+ page
+* Lanyard
 
-What content and how to curate?
+//
+
+. Should any of these channels be fed onto the home page of the website? 
+** If so, how much of the content should be fed onto the home page?
+. Should any of these channels have their own webpage/top level navigation on asciidoctor.org?
+** Blog posts, which currently consist of project announcements, have their own page on asciidoctor.org.
+** The mailing list has top level navigation, labeled Discuss.
+** The repository has top level navigation, labeled Code.
 
 // Feedback
 // Q&A featurettes
