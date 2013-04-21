@@ -101,12 +101,16 @@ https://github.com/asciidoctor/asciidoctor/issues?labels=next&milestone=3&page=1
 
 At the time of writing, the major issues have been tackled and what remains are minor issues and polishing.
 
-To get the release out the door in time, I'm looking for people interested in reviewing the pull requests. Brian Leathem has been a code review machine, having reviewed almost all of the pull requests in this release. By reviewing pull requests, you can start to get familiar with the code, a key step towards becoming a contributor to the core.
+To get the release out the door in time, I'm looking for people interested in reviewing the pull requests.
+Brian Leathem has been a code review machine, having reviewed almost all of the pull requests in this release.
+By reviewing pull requests, you can start to get familiar with the code, a key step towards becoming a contributor to the core.
 
 == Feedback
 
-If you have feedback or questions about this release, fire away. I'm interested to hear them.
+If you have feedback or questions about this release, fire away.
+I'm interested to hear them.
 
 == Final thoughts
 
-The amount of participation in the Asciidoctor project, particularly around the integrations, has increased tremendously since the last release. I'm very grateful to everyone who participates, especially those who contribute and/or spread the word :) Together, we're making documentation easy, fun and rewarding!
+The amount of participation in the Asciidoctor project, particularly around the integrations, has increased tremendously since the last release.
+I'm very grateful to everyone who participates, especially those who contribute and/or spread the word :) Together, we're making documentation easy, fun and rewarding!
