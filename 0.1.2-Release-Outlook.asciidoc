@@ -23,7 +23,7 @@ docinfo files::
 
 leveloffset::
 
-  the leveloffset attribute is now supported (intended for combining several standalone documents together as a master document)
+  the leveloffset attribute is now supported (intended for combining several standalone documents together into a master document)
 
   issues;;
     * https://github.com/asciidoctor/asciidoctor/issues/212
