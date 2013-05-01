@@ -1,3 +1,5 @@
+NOTE: @graphitefriction 'forked' this content on 5/1/2013 to create a new guide for the webpage.
+
 asciidoctor:: present when Asciidoctor is processing the document (read-only, asciidoctor)
 asciidoctor-version:: the version of Asciidoctor that is processing the document (read-only, asciidoctor)
 sectids:: docme
