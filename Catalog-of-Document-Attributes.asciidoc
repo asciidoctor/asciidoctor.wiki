@@ -48,6 +48,6 @@ revremark:: docme
 icons:: docme
 language:: docme
 toc-placement:: The location in the document where the table of contents (toc) is automatically inserted when the toc is enabled. (default: +auto+)
-unset::: the toc is not automatically inserted
-+auto+::: the toc is inserted in the document header
-+premable+::: the toc is inserted in the preamble, below the content
+toc-placement!::: the toc is not automatically inserted
+toc-placement=auto::: the toc is inserted in the document header
+toc-placement=premable::: the toc is inserted in the preamble, below the content
