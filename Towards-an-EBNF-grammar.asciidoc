@@ -1,0 +1,7 @@
+Many people would like to see an EBNF grammar created for AsciiDoc.
+In order to get there, some of the ambiguities need to be cut from the syntax.
+These cuts will be good anyway since it will eliminate some of bad practices used by writers and generally make AsciiDoc cleaner.
+
+== Recommendations for syntax to cut or alter
+
+...
