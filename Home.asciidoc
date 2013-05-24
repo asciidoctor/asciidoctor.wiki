@@ -17,6 +17,7 @@ If there is a page missing below, look for it in the link:wiki/_pages[index of p
 - link:wiki/How-to-set-the-background-color-of-a-table-cell[How to set the background color of a table cell]
 - https://coderwall.com/p/ams5ga[AsciiDoc source code block shorthand]
 - https://coderwall.com/p/3ofteg[Markdown headings in AsciiDoc]
+- link:wiki/Enabling-the-caption-for-a-block-with-no-title[Enabling the caption for a block with no title]
 
 == Release outlooks
 
