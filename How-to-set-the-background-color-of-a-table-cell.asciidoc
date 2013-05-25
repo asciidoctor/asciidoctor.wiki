@@ -62,4 +62,4 @@ Notice the +<?dbfo bgcolor="red"?>+ in the output.
 
 == Asciidoctor solution
 
-Not documented.
+Works out of the box as of Asciidoctor 0.1.3.
