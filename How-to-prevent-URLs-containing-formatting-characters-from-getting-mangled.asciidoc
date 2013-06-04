@@ -33,3 +33,5 @@ The link substitution is a macro, so here we enable the macros substitution to c
 The `\]` is required to prevent the inline pass macro from ending prematurely. It is unescaped when the text is stored.
 
 NOTE: The inline pass macro is similar to the double dollar ($$) escape, except that the inline pass macro gives you to opportunity to perform substitutions on the text prior to reinsertion into the document.
+
+CAUTION: This solution works in Asciidoctor, but is known to be error prone in AsciiDoc (Python).
