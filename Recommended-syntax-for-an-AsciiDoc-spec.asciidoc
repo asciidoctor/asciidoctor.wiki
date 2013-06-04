@@ -1,0 +1,23 @@
+This page catalogs syntax recommendations (including deprecation) in anticipation of an AsciiDoc spec.
+
+== Setext (two-line) section titles
+
+Setext (two-line) section titles should be deprecated.
+We often hear authors complain about them because:
+
+* They require excessive typing
+* They are required to match the length of the title, making them:
+** a pain to maintain
+** incompatible with languages that have double-width characters
+** display inconsistently when render in a non-monospaced font
+* They require writer's to remember the mapping from symbols to levels
+
+== Emphasized text
+
+The single-quote form to mark emphasized text should be deprecated (in favor of the underscore form)
+
+Reasoning:
+
+* Using single quotes for italic is not what people expect (and could format text meant to be in single quotes)
+* The single quote form doesn't have an unconstrained equivalent, so you have to switch to the underscores anyway
+* The underscore form is consistent w/ Markdown
