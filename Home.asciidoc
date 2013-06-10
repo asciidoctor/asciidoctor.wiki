@@ -27,3 +27,4 @@ If there is a page missing below, look for it in the link:wiki/_pages[index of p
 == Development
 
 - link:wiki/New-syntax-design[New syntax design]
+- link:wiki/Research-and-background-resources[Research and background resources]
