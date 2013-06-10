@@ -1,0 +1,49 @@
+== Project Workflow
+
+* http://scottchacon.com/2011/08/31/github-flow.html[GitHub flow]
+* http://www.lullabot.com/blog/managing-projects-github[Managing Projects with GitHub]
+* http://opensource.com/business/13/6/four-types-organizational-structures-within-open-source-communities[Four types of open source communities]
+* http://scottberkun.com/2013/why-communities-thrive-or-die/[Why Communities Thrive Or Die]
+** Check out the comments section for the questions
+** http://scottberkun.com/2013/blog-community-panel-summary/[Panel Summary]
+* http://opensource.com/business/13/5/open-project-interview[Open source project management]
+** http://www.project-open.com/[Project Open]
+* http://commonsinabox.org/[Commons in a box]
+** Free software project that turns the infrastructure that powers the CUNY Academic Commons into an easy-to-install package. 
+** Responsive, highly customizable theme based on PressCrew’s Infinity Theming Engine.
+** Collaborative document creation and file sharing
+
+== Project Documentation and Content
+
+* http://www.mendix.com/think-tank/tips-for-bringing-novice-developers-up-to-speed/[Tips for Bringing Novice Developers Up To Speed]
+* https://github.com/Lullabot/drupal-boilerplate[Drupal boilerplate]
+* http://docs.neo4j.org/chunked/snapshot/community-docs.html#_a_sample_java_based_documentation_test[Writing Neo4j Documentation]
+* http://svenpet.com/2013/06/10/power-to-the-developers/[Power to the developers]
+* http://tillje.wordpress.com/2013/05/20/how-to-select-an-open-access-journal/[Open Access Journal]
+
+== Presentations, Web and HTML
+
+* http://katemats.com/public-speaking-at-a-conference/[So you want to speak at a conference….]
+* http://www.mzlinux.org/?q=node/346[HTML slide show tools and formats]
+* http://blog.neo4j.org/2012/06/lab-friday-from-asciidoc-to-html-5.html[AsciiDoc to HTML5 by Neo4j]
+* https://github.com/imakewebthings/deck.js/wiki[Deck.js resources, extensions, and scripts]
+* http://jankfree.org/[Make the Web Jank-free!]
+** List of HTML5, JavaScript, and Google articles and presentations
+* http://www.webdesignerdepot.com/2013/05/common-misconceptions-about-responsive-design/[Common misconceptions about responsive design]
+
+== Syntax
+
+* http://www.joelonsoftware.com/articles/Unicode.html[The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets]
+* http://www.courses.vcu.edu/ENG-jeh/BeginningReporting/Writing/storystructure.htm[Journal article story structure]
+* http://en.wikipedia.org/wiki/News_style[News article tags]
+* http://en.wikipedia.org/wiki/Inverted_pyramid[Inverted pyramid]
+* http://www.ohlone.edu/people/bparks/docs/basicnewswriting.pdf[Basic news writing]
+* http://www.npr.org/api/index[NPR API]
+
+
+
+== Infrastructure
+
+* http://chrisvest.name/released-stormpot-21.html[Stormpot]
+** Java object pooling library
+** Pool interface specifically designed to achieve high throughput
