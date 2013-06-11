@@ -19,6 +19,7 @@ If there is a page missing below, look for it in the link:wiki/_pages[index of p
 - https://coderwall.com/p/3ofteg[Markdown headings in AsciiDoc]
 - link:wiki/Enabling-the-caption-for-a-block-with-no-title[Enabling the caption for a block with no title]
 - link:wiki/How-to-prevent-URLs-containing-formatting-characters-from-getting-mangled[How to prevent URLs containing formatting characters from getting mangled]
+- link:wiki/How-to-create-a-link-to-relative-documents-so-it-works-in-GitHub-previews-and-when-published[How to create a link to a relative AsciiDoc document that resolves on GitHub and in published documentation]
 
 == Release outlooks
 
