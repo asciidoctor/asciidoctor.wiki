@@ -11,7 +11,7 @@ ifdef::host-github[:ext-relative: .adoc]
 ifndef::host-github[:ext-relative: {outfilesuffix}]
 ----
 
-NOTE: If you are using the GitHub wiki to write documentation, then `ext-relative` should be blank.
+IMPORTANT: If you are using the GitHub wiki to write documentation, then `ext-relative` should be blank.
 
 NOTE: The attribute `outfilesuffix` is set automatically based on the backend in use.
 
