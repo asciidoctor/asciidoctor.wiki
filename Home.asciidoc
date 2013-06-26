@@ -1,4 +1,4 @@
-Welcome to the Asciidoctor wiki!
+Welcome to the wiki for http://asciidoctor.org[Asciidoctor]!
 
 To see what's new and noteworthy in Asciidoctor, refer to the link:wiki/CHANGELOG[CHANGELOG].
 
