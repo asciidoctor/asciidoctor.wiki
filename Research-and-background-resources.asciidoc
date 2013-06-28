@@ -40,7 +40,10 @@
 * http://www.ohlone.edu/people/bparks/docs/basicnewswriting.pdf[Basic news writing]
 * http://www.npr.org/api/index[NPR API]
 
+== Structure
 
+* http://alistapart.com/about/style-guide[A List Apart Style Guide]
+* http://uxdesign.smashingmagazine.com/2011/11/29/the-perfect-paragraph[The Perfect Paragraph]
 
 == Infrastructure
 
