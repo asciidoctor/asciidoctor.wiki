@@ -20,6 +20,7 @@
 * http://docs.neo4j.org/chunked/snapshot/community-docs.html#_a_sample_java_based_documentation_test[Writing Neo4j Documentation]
 * http://svenpet.com/2013/06/10/power-to-the-developers/[Power to the developers]
 * http://tillje.wordpress.com/2013/05/20/how-to-select-an-open-access-journal/[Open Access Journal]
+* http://www.enigmastation.com/posts/tips-on-writing-articles[Tips on Writing Articles]
 
 == Presentations, Web and HTML
 
