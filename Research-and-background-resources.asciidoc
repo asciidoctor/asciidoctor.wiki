@@ -21,6 +21,7 @@
 * http://svenpet.com/2013/06/10/power-to-the-developers/[Power to the developers]
 * http://tillje.wordpress.com/2013/05/20/how-to-select-an-open-access-journal/[Open Access Journal]
 * http://www.enigmastation.com/posts/tips-on-writing-articles[Tips on Writing Articles]
+* http://drbacchus.com/open-help-conference-2013[Notes by Richard Bowen about what he learned at the OpenHelp Conference]
 
 == Presentations, Web and HTML
 
@@ -31,6 +32,7 @@
 * http://jankfree.org/[Make the Web Jank-free!]
 ** List of HTML5, JavaScript, and Google articles and presentations
 * http://www.webdesignerdepot.com/2013/05/common-misconceptions-about-responsive-design/[Common misconceptions about responsive design]
+* http://reuze.me/[Reuze is a teeny-tiny front end framework that makes generating structure for blogs and article-heavy sites]
 
 == Syntax
 
