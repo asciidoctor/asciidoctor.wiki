@@ -22,6 +22,7 @@
 * http://tillje.wordpress.com/2013/05/20/how-to-select-an-open-access-journal/[Open Access Journal]
 * http://www.enigmastation.com/posts/tips-on-writing-articles[Tips on Writing Articles]
 * http://drbacchus.com/open-help-conference-2013[Notes by Richard Bowen about what he learned at the OpenHelp Conference]
+** Kitsune: mix between Q/A site and a wiki/article site, might be a good platform for "promoting from forum to useful reuseable answer" _via Aslak Knutsen_
 
 == Presentations, Web and HTML
 
