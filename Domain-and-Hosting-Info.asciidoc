@@ -1,0 +1,34 @@
+This page documents the administrative information about the domains maintained by the Asciidoctor project and where they are hosted.
+
+== Domain registration
+
+Domains::
+* asciidoctor.org (expires on 12/27/2013)
+* asciidoctor.info (expires on 12/27/2013)
+
+Registrar:: GoDaddy.com
+
+Administrative contact::
++
+[quote]
+Asciidoctor Project +
+Dan Allen +
+asciidoctor@mojavelinux.com
+
+== Hosting: asciidoctor.org
+
+Nameservers::
+* ns37.domaincontrol.com
+* ns38.domaincontrol.com
+
+Routing::
+* asciidoctor.org => 204.232.175.78 (GitHub Pages)
+* discuss.asciidoctor.org => n6.nabble.com
+* themes.asciidoctor.org => @
+* www.asciidoctor.org => @
+
+Content is managed in the git repository https://github.com/asciidoctor/asciidoctor.github.com and is published to GitHub Pages.
+
+== Hosting: asciidoctor.info
+
+Forwards to asciidoctor.info
