@@ -1,4 +1,4 @@
-This page documents the administrative information about the domains maintained by the Asciidoctor project and where they are hosted.
+This page is a record of the administrative information about the domains maintained in the Asciidoctor project and where they are hosted.
 
 == Domain registration
 
