@@ -37,4 +37,4 @@ To see what's new and noteworthy in Asciidoctor, refer to the link:wiki/CHANGELO
 
 == Administrative
 
-- link:wiki/Domain-and-hosting-info[Domain and hosting information] (asciidoctor.org)
+- link:wiki/domain-and-hosting-info[Domain and hosting information] (asciidoctor.org)
