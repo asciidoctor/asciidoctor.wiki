@@ -1,4 +1,5 @@
 This document has two purposes:
+
 1. To describe the Asciidoctor project's documentation requirements and objectives
 2. To map the workflow tasks and automation routes needed create and maintain the documentation.
 
@@ -9,27 +10,12 @@ The Asciidoctor project serves a wide variety of end users.
 To assist new and experienced users, at a minimum, the project needs to maintain:
 
 * Install and use quick start (Core)
-** Users with technical experience and knowledge of previous Asciidoctor versions and the AsciiDoc syntax
-** Basic instructions showing how to install, run, and produce default output
 * Writing quick start (Docs)
-** All users
-** Definitions and examples of the most commonly used syntax
-* User manual (All repos)
-** New and experienced users of all technical backgrounds
-** A complete reference guide describing how to use the application
-*** Describes each feature of the application, its benefit(s), and how to use it
-*** Screenshots and complete code examples are the best way to show the user what to expect and how to do it
-*** Troubleshooting tips
-*** Excellent, intuitive navigation (table of contents, index, clear next steps
-*** Glossary
-* Technical manual (All repos)
-** Developers, testers, and experienced users
-** A complete reference guide defining the source code and how it operates
-* Contributor manual
-* Syntax and Code Dictionary (All repos)
-** All users
-** List of all syntax and commands 
-* README (All repos)
+* User manual (All)
+* Technical manual (All)
+* Contributor manual (Docs and Core)
+* Syntax and Code Dictionary (All)
+* README (All)
 
 == What is the Docs Repo?
 
@@ -52,7 +38,67 @@ Publication sources will then pull from the Docs repository for content (ex. the
 2. branch solely for updating the documentation
 3. Code examples are to be pulled directly from the source code or test suite
 
-=== README Template
+== Quick Start Templates
+
+Contains requirements, installation, configuration and basic usage instructions with examples
+
+=== Install and Use Quick Start
+
+For users with technical experience and knowledge of previous Asciidoctor versions and the AsciiDoc syntax
+
+Basic instructions showing how to install, run, and produce default output
+
+=== Writing Quick Start
+
+All users
+
+Definitions and examples of the most commonly used syntax
+
+== User Manual Template
+
+New and experienced users of all technical backgrounds
+
+A complete reference guide describing how to use the application
+
+* Describes each feature of the application, its benefit(s), and how to use it
+* Screenshots and complete code examples are the best way to show the user what to expect and how to do it
+* Troubleshooting tips
+* Excellent, intuitive navigation (table of contents, index, clear next steps)
+* Glossary
+
+Contains definitions and working usage examples of all attributes, options, styles, configurations
+
+=== Common User Manual Structure
+
+Title page
+Copyright and license page
+How to navigate the manual
+Table of Contents
+Description of the primary benefits and supporting features of the application.
+Quick start chapter(s)
+Chapters concentrating on each benefit of the application including robust examples, and definitions and code snippets of all associated attributes, options, styles, output considerations, troubleshooting steps and solutions.
+FAQ (Frequently Asked Questions)
+Additional resources list
+Glossary
+Index
+
+== Technical Manual Template
+
+For developers, testers, and experienced users
+
+A complete reference guide defining the source code and how it operates.
+
+== Contributor Manual Template
+
+All users
+
+== Syntax and Code Dictionary
+
+All users
+
+List of all syntax and commands 
+
+== README Template
 
 1. What the project does
 2. Whom it’s for
@@ -82,37 +128,6 @@ Troubleshooting
 Credits and acknowledgments
 Changelog, detailed, intended for programmers
 News, basic changelog, intended for users
-
-=== Reference Documentation Template
-
-Contains definitions and working usage examples of all attributes, options, styles, configurations
-
-==== Common User Manual Structure
-
-Title page
-Copyright and license page
-How to navigate the manual
-Table of Contents
-Description of the primary benefits and supporting features of the application.
-Quick start chapter(s)
-Chapters concentrating on each benefit of the application including robust examples, and definitions and code snippets of all associated attributes, options, styles, output considerations, troubleshooting steps and solutions.
-FAQ (Frequently Asked Questions)
-Additional resources list
-Glossary
-Index
-
-=== Quickstarts
-
-Contains requirements, installation, configuration and basic usage instructions with examples
-
-=== Tutorials
-
-* Usually targetted at new users
-* Step by step instructions demonstrating how to complete a process, use a feature, etc.
-** Purpose of the process or feature
-** Demonstration (usually with examples and screenshots) divided into brief sections
-** Review/Reiteration of tutorial purpose
-** Next tutorial and/or additional resources
 
 == Documentation Webpage Topic flow (aka the navigation)
 
@@ -216,3 +231,12 @@ Markdown
 * API Doc
 * Presentations, Screencasts and Videos
 * Asciidoctor in Use
+
+=== Tutorials
+
+* Usually targetted at new users
+* Step by step instructions demonstrating how to complete a process, use a feature, etc.
+** Purpose of the process or feature
+** Demonstration (usually with examples and screenshots) divided into brief sections
+** Review/Reiteration of tutorial purpose
+** Next tutorial and/or additional resources
