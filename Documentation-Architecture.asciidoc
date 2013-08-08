@@ -44,90 +44,179 @@ Contains requirements, installation, configuration and basic usage instructions 
 
 === Install and Use Quick Start
 
-For users with technical experience and knowledge of previous Asciidoctor versions and the AsciiDoc syntax
-
 Basic instructions showing how to install, run, and produce default output
+
+*Audience*
+
+For users with technical experience and knowledge of previous Asciidoctor versions and the AsciiDoc syntax
 
 === Writing Quick Start
 
-All users
-
 Definitions and examples of the most commonly used syntax
+
+*Audience* 
+
+All users
 
 == User Manual Template
 
-New and experienced users of all technical backgrounds
+A complete reference guide describing how to use the application.
 
-A complete reference guide describing how to use the application
+Contains definitions and working usage examples of all attributes, options, styles, configurations
 
 * Describes each feature of the application, its benefit(s), and how to use it
 * Screenshots and complete code examples are the best way to show the user what to expect and how to do it
 * Troubleshooting tips
 * Excellent, intuitive navigation (table of contents, index, clear next steps)
-* Glossary
 
-Contains definitions and working usage examples of all attributes, options, styles, configurations
+*Audience* 
 
-=== Common User Manual Structure
+New and experienced users of all technical backgrounds
 
-Title page
-Copyright and license page
-How to navigate the manual
-Table of Contents
-Description of the primary benefits and supporting features of the application.
-Quick start chapter(s)
-Chapters concentrating on each benefit of the application including robust examples, and definitions and code snippets of all associated attributes, options, styles, output considerations, troubleshooting steps and solutions.
-FAQ (Frequently Asked Questions)
-Additional resources list
-Glossary
-Index
+*Writing style*
 
-== Technical Manual Template
+Conversational and detailed
 
-For developers, testers, and experienced users
+.User Manual Template
+----
+= Title page
 
-A complete reference guide defining the source code and how it operates.
+== Copyright and license page
+
+== How to navigate the manual
+
+== Table of Contents
+
+== Description of the primary benefits and supporting features of the application.
+
+== Quick start chapter(s)
+
+== Individual Chapters 
+
+Each chapter concentrates on a benefit of the application.
+
+A chapter includes:
+* robust, working examples
+* definitions 
+* associated attributes, options, styles
+* output and backend variation considerations
+* troubleshooting steps and solutions
+
+== FAQ (Frequently Asked Questions)
+
+== Additional resources list
+
+== Glossary
+
+== Index
+----
+
+== Technical Manual
+
+A complete reference manual defining the source code and how it operates.
+
+*Audience* 
+
+Developers, testers, and experienced users
+
+*Writing style*
+
+Concise but conversational
+
+.Technical Manual Template
+----
+Pending
+----
 
 == Contributor Manual Template
 
-All users
+*Audience* 
+
+All levels of users and developers
+
+*Writing style*
+
+Conversational
+
+.Contributor Manual Template
+----
+Pending
+----
 
 == Syntax and Code Dictionary
 
-All users
-
 List of all syntax and commands 
 
-== README Template
+*Audience* 
 
-1. What the project does
-2. Whom it’s for
-3. Operating systems and/or platforms it runs on
-4. Any dependencies and requirements
-5. How to install it, or a pointer to in-depth directions
-6. Links to help and contact info
-7. License
+Users and developers
 
-Write it for someone who has never heard of your project.
-Define terms and acronym.
-Link to more complete docs, tutorials, how-to materials.
+*Writing style*
 
-* Packaged with the gem and presented on repository home page
+Extremely concise
 
-General Information
-Configuration instructions
-Installation instructions
-A file manifest (list of files included)
-Operating instructions (or link to docs)
-Copyright and licensing information
-AUTHORS	Credits
-THANKS	Credits and acknowledgments
-Contact and Help information
-Known bugs and instructions on reporting new ones
-Troubleshooting
-Credits and acknowledgments
-Changelog, detailed, intended for programmers
-News, basic changelog, intended for users
+== README
+
+The README is the minimum amount of documentation that is packaged with the gem.
+It is also part of the project's landing page on GitHub.
+
+*Audience* 
+
+All levels of users and developers
+
+*Writing style*
+
+The README should be concisely written.
+However, it should also be compelling and informative, as it will be the first document describing what your project does that many potential users will see.
+Make sure to define any terms and acronyms.
+
+.README Template
+----
+== Overview
+
+* Brief description of the project's purpose and main benefit(s)
+* The types of users this project helps
+* Link(s) to other primary help documents and sources
+
+== Operating systems and/or platforms it runs on
+
+Be brief, provide links to more detailed documentation
+
+== Dependency and configuration requirements
+
+Be brief, provide links to more detailed documentation
+
+== List of files/directory structure
+
+Optional depending on the complexity of the project
+
+== Basic installation instructions
+
+Be brief, provide links to more detailed documentation
+
+== Basic usage instructions
+
+Be brief, provide links to more detailed documentation
+
+== Copyright and licensing information
+
+== Author(s)
+
+== Thanks, acknowledgements, and credits
+
+== Basic contact and help information
+
+Provide links
+
+== Bugs
+
+* List of known bugs
+* Instructions on reporting new bugs
+
+== Changelog
+
+== Basic contributing instructions
+----
 
 == Documentation Webpage Topic flow (aka the navigation)
 
