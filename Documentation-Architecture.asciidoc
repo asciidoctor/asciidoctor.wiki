@@ -38,6 +38,24 @@ Publication sources will then pull from the Docs repository for content (ex. the
 2. branch solely for updating the documentation
 3. Code examples are to be pulled directly from the source code or test suite
 
+*Overview*
+
+* Each project repository in the Asciidoctor organization will have its own documentation, which will be stored in a top level file named `docs`.
+* Screenshots, images, figures, etc. for the documentation will be stored in `docs\assets\`.
+* Code snippets and examples should be linked and automatically extracted from the source code or test cases to ensure accuracy.
+* The code must be tested.
+* The Asciidoctor organization Docs repository will build each projects' documentation for publication on the Asciidoctor project.
+* It will also build additional and alternate forms of documentation from content and code flagged and included throughout the repositories.
+
+////
+----
+The documents can use code snippets which will extract code from the project. The corresponding code must be deployed to the sources.jar or test-sources.jar file.
+----
+
+----
+The above files are all consumed by the build of the manual (by adding them as dependencies). To get content included in the manual, it has to be explicitly included by a document in the manual as well.
+----
+////
 == Quick Start Templates
 
 Contains requirements, installation, configuration and basic usage instructions with examples
