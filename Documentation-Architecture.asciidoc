@@ -76,59 +76,6 @@ Definitions and examples of the most commonly used syntax
 
 All users
 
-== User Manual Template
-
-A complete reference guide describing how to use the application.
-
-Contains definitions and working usage examples of all attributes, options, styles, configurations
-
-* Describes each feature of the application, its benefit(s), and how to use it
-* Screenshots and complete code examples are the best way to show the user what to expect and how to do it
-* Troubleshooting tips
-* Excellent, intuitive navigation (table of contents, index, clear next steps)
-
-*Audience* 
-
-New and experienced users of all technical backgrounds
-
-*Writing style*
-
-Conversational and detailed
-
-.User Manual Template
-----
-= Title page
-
-== Copyright and license page
-
-== How to navigate the manual
-
-== Table of Contents
-
-== Description of the primary benefits and supporting features of the application.
-
-== Quick start chapter(s)
-
-== Individual Chapters 
-
-Each chapter concentrates on a benefit of the application.
-
-A chapter includes:
-* robust, working examples
-* definitions 
-* associated attributes, options, styles
-* output and backend variation considerations
-* troubleshooting steps and solutions
-
-== FAQ (Frequently Asked Questions)
-
-== Additional resources list
-
-== Glossary
-
-== Index
-----
-
 == Technical Manual
 
 A complete reference manual defining the source code and how it operates.
@@ -172,69 +119,6 @@ Users and developers
 *Writing style*
 
 Extremely concise
-
-== README
-
-The README is the minimum amount of documentation that is packaged with the gem.
-It is also part of the project's landing page on GitHub.
-
-*Audience* 
-
-All levels of users and developers
-
-*Writing style*
-
-The README should be concisely written.
-However, it should also be compelling and informative, as it will be the first document describing what your project does that many potential users will see.
-Make sure to define any terms and acronyms.
-
-.README Template
-----
-== Overview
-
-* Brief description of the project's purpose and main benefit(s)
-* The types of users this project helps
-* Link(s) to other primary help documents and sources
-
-== Operating systems and/or platforms it runs on
-
-Be brief, provide links to more detailed documentation
-
-== Dependency and configuration requirements
-
-Be brief, provide links to more detailed documentation
-
-== List of files/directory structure
-
-Optional depending on the complexity of the project
-
-== Basic installation instructions
-
-Be brief, provide links to more detailed documentation
-
-== Basic usage instructions
-
-Be brief, provide links to more detailed documentation
-
-== Copyright and licensing information
-
-== Author(s)
-
-== Thanks, acknowledgements, and credits
-
-== Basic contact and help information
-
-Provide links
-
-== Bugs
-
-* List of known bugs
-* Instructions on reporting new bugs
-
-== Changelog
-
-== Basic contributing instructions
-----
 
 == Documentation Webpage Topic flow (aka the navigation)
 
@@ -338,12 +222,3 @@ Markdown
 * API Doc
 * Presentations, Screencasts and Videos
 * Asciidoctor in Use
-
-=== Tutorials
-
-* Usually targetted at new users
-* Step by step instructions demonstrating how to complete a process, use a feature, etc.
-** Purpose of the process or feature
-** Demonstration (usually with examples and screenshots) divided into brief sections
-** Review/Reiteration of tutorial purpose
-** Next tutorial and/or additional resources
