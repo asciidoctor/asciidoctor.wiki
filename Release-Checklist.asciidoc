@@ -26,6 +26,7 @@ A draft of the steps to prepare a release.
 * proofread description
   - in .gemspec
   - in README.adoc
+  - in repository metadata on github.com
 
 == General QA
 
