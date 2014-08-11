@@ -20,6 +20,8 @@ A draft of the steps to prepare a release.
 * verify `-a source-highlighter=pygments -a linenums -a pygments-linenums-mode=table` adds line numbers to source code using table
 * verify `-a source-highlighter=highlightjs -a linenums` adds line numbers to source code
 * verify long author line wraps correctly
+* verify Print Preview for article doctype
+* verify Print Preview for book doctype
 
 == Gem QA
 
@@ -31,3 +33,8 @@ A draft of the steps to prepare a release.
 == General QA
 
 * test on Windows
+
+== Website
+
+* upgrade Asciidoctor to latest release (final release when ready, release candidate before)
+* pull latest content styles from default stylesheet
