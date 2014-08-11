@@ -1,0 +1,32 @@
+A draft of the steps to verify prior to a release.
+
+== Stylesheet QA
+
+* verify `-a toc!` does not create a TOC
+* verify `-a toc` creates TOC in header (below title)
+* verify `-a toc=header` creates TOC in header (below title)
+* verify `-a toc=preamble` creates TOC in preamble
+* verify `-a toc=left` creates TOC in left sidebar
+* verify `-a toc=right` creates TOC in right sidebar
+* verify `-a toc=macro` creates TOC at position of toc::[] macro
+* verify `-a source-highlighter!` does not highlight source code, but listing has background color
+* verify `-a source-highlighter=coderay` highlights source code with CodeRay
+* verify `-a source-highlighter=pygments` highlights source code with Pygments
+* verify `-a source-highlighter=highlightjs` highlights source code with highlight.js
+* verify `-a source-highlighter=prettify` highlights source code with prettify
+* verify `-a source-highlighter=coderay -a linenums` adds line numbers to source code
+* verify `-a source-highlighter=coderay -a linenums -a coderay-linenums-mode=table` adds line numbers to source code using table
+* verify `-a source-highlighter=pygments -a linenums` adds line numbers to source code
+* verify `-a source-highlighter=pygments -a linenums -a pygments-linenums-mode=table` adds line numbers to source code using table
+* verify `-a source-highlighter=highlightjs -a linenums` adds line numbers to source code
+* verify long author line wraps correctly
+
+== Gem QA
+
+* proofread description
+  - in .gemspec
+  - in README.adoc
+
+== General QA
+
+* test on Windows
