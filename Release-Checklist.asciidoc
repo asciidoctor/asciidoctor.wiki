@@ -1,5 +1,11 @@
 A draft of the steps to prepare a release.
 
+== Setup
+
+Install the release candidate:
+
+ $ gem install asciidoctor --pre
+
 == Stylesheet QA
 
 * verify `-a toc!` does not create a TOC
