@@ -38,3 +38,4 @@ A draft of the steps to prepare a release.
 
 * upgrade Asciidoctor to latest release (final release when ready, release candidate before)
 * pull latest content styles from default stylesheet
+* remove `revdate` attribute, update date in revision line and remove `page-draft` attribute
