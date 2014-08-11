@@ -29,6 +29,8 @@ A draft of the steps to prepare a release.
   - in .gemspec
   - in README.adoc
   - in repository metadata on github.com
+* update CHANGELOG.adoc
+* put the CHANGELOG from the latest release in CHANGELOG section of the README.adoc
 
 == General QA
 
