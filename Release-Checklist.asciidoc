@@ -37,7 +37,7 @@ Install the release candidate:
   - in repository metadata on github.com
 * update CHANGELOG.adoc
 * put the CHANGELOG from the latest release in CHANGELOG section of the README.adoc
-* regenerate the man page
+* update version in man page and regenerate
 
 == General QA
 
