@@ -35,7 +35,8 @@ Install the release candidate:
   - in .gemspec
   - in README.adoc
   - in repository metadata on github.com
-* update CHANGELOG.adoc
+* add all changes to CHANGELOG.adoc
+* set release date in CHANGELOG.adoc
 * put the CHANGELOG from the latest release in CHANGELOG section of the README.adoc
 * update version in man page and regenerate
 
