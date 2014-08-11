@@ -41,6 +41,7 @@ Install the release candidate:
 == General QA
 
 * test on Windows
+* build asciidoctor.js against release candidate
 
 == Website
 
