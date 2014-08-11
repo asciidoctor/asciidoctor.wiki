@@ -1,4 +1,4 @@
-A draft of the steps to verify prior to a release.
+A draft of the steps to prepare a release.
 
 == Stylesheet QA
 
