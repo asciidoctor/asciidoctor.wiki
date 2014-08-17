@@ -1,5 +1,5 @@
 A queue of high-level topics for future meetings, BOFs or conferences.
-As Linda Richman would say, "Talk among yourselves."
+As Linda Richman would say, “Talk among yourselves.”
 
 * Migrating the discussion list to Discourse (or alternative)
 * Inline parsing using a recursive decent parser
