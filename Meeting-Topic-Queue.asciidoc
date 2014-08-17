@@ -7,10 +7,11 @@ As Linda Richman would say, “Talk among yourselves.”
 * Additional extension points (e.g., block filters)
 * Documentation layout and aggregation (DRY, C.O.P.E.)
 * Stylesheet factory (Foundation 5, Bootstrap 3)
-* Visual testing
+* Visual QA
 * Linux packaging
 * Standardization (i.e., UniDoc)
 * Software Freedom Conservancy membership
 * Google Summer of Code, Outreach Program for Women, etc.
 * Automation
 * Linked assets (e.g., alternate CDNs that we control, like Bintray)
+* Deployment, configurating & experience on services like GitHub / ReadTheDocs
