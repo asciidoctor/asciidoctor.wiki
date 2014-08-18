@@ -15,3 +15,4 @@ As Linda Richman would say, “Talk among yourselves.”
 * Automation
 * Linked assets (e.g., alternate CDNs that we control, like Bintray)
 * Deployment, configurating & experience on services like GitHub / ReadTheDocs
+* Test suite (specifically core)
