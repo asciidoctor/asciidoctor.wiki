@@ -16,4 +16,4 @@ As Linda Richman would say, “Talk among yourselves.”
 * Linked assets (e.g., alternate CDNs that we control, like Bintray)
 * Deployment, configurating & experience on services like GitHub / ReadTheDocs
 * Test suite (specifically core)
-* Release planning and management / using issue milestones and labels
+* Release planning and management / using issue milestones and consistent labels
