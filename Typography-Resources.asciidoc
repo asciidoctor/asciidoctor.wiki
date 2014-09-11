@@ -1,0 +1,7 @@
+Resources related to typography.
+
+http://typecast.com/blog/a-more-modern-scale-for-web-typography[A More Modern Scale for Web Typography]::
+Proposes a new approach for creating a scale for font sizes, line spacings and spacings
+
+http://ie.microsoft.com/testdrive/graphics/opentype/opentype-fontbureau/index.html[The New Web Typography]::
+A site dedicated to OpenType
