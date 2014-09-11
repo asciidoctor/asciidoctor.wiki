@@ -9,5 +9,5 @@ A site dedicated to OpenType
 http://alistapart.com/article/how-we-read[How We Read] (alistapart.com)::
 The first chapter from Jason Santa Maria's book “On Web Typography” about how humans read type.
 
-http://ti.arc.nasa.gov/m/profile/adegani/Flight-Deck_Documentation.pdf[On the Typography of Flight Deck Documentation] (ti.arc.nasa.gov)::
+http://ti.arc.nasa.gov/m/profile/adegani/Flight-Deck_Documentation.pdf[On the Typography of Flight Deck Documentation] (pdf, ti.arc.nasa.gov)::
 A book about the importance of typography in flight deck documentation.
