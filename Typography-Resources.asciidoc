@@ -5,3 +5,6 @@ Proposes a new approach for creating a scale for font sizes, line spacings and s
 
 http://ie.microsoft.com/testdrive/graphics/opentype/opentype-fontbureau/index.html[The New Web Typography] (ie.microsoft.com)::
 A site dedicated to OpenType
+
+http://alistapart.com/article/how-we-read[How We Read] (alistapart.com)::
+The first chapter from Jason Santa Maria's book “On Web Typography” about how humans read type.
