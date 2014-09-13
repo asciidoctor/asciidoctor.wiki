@@ -11,7 +11,7 @@ As Linda Richman would say, “Talk among yourselves.”
 * Linux packaging
 * Standardization (i.e., UniDoc)
 * Software Freedom Conservancy membership
-* Google Summer of Code, Outreach Program for Women, etc.
+* https://developers.google.com/open-source/soc/[Google Summer of Code], https://wiki.gnome.org/OutreachProgramForWomen[Gnome Outreach Program for Women], https://www.facebook.com/OpenAcademyProgram/info[Facebook Open Academy] (and CS at Stanford)
 * Automation
 * Linked assets (e.g., alternate CDNs that we control, like Bintray)
 * Deployment, configurating & experience on services like GitHub / ReadTheDocs
