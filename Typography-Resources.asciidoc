@@ -11,3 +11,6 @@ The first chapter from Jason Santa Maria's book “On Web Typography” about ho
 
 [pdf] http://ti.arc.nasa.gov/m/profile/adegani/Flight-Deck_Documentation.pdf[On the Typography of Flight Deck Documentation] (ti.arc.nasa.gov)::
 A book about the importance of typography in flight deck documentation.
+
+http://www.adamkaplan.me/grid[Responsive Design in a Nutshell] (adamkaplan.me)::
+A simple guide to responsive design.
