@@ -1,0 +1,4 @@
+Documentation and articles about publishing pipelines.
+
+http://blog.codeship.io/2014/02/04/continuous-deployment-static-pages-amazon-s3.html[How we use Middleman and Codeship to deploy our Documentation to Amazon S3] (codeship.io)::
+Details of how Codeship implemented its docs and where they deploy them.
