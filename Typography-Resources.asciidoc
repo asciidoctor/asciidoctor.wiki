@@ -14,3 +14,6 @@ A book about the importance of typography in flight deck documentation.
 
 http://www.adamkaplan.me/grid[Responsive Design in a Nutshell] (adamkaplan.me)::
 A simple guide to responsive design.
+
+http://www.beelinereader.com[BeeLine Reader] (beelinereader.com)::
+BeeLine Reader makes reading faster and easier by using a color gradient that guides your eyes from the end of one line to the beginning of the next.
