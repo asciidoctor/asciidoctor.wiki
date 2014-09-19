@@ -1,0 +1,3 @@
+Resources for developing a grammar for AsciiDoc.
+
+https://github.com/kernow/shortcode/blob/master/README.md[shortcode] (github.com):: a PEG grammar for parsing Wordpress shortcodes
