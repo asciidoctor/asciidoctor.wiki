@@ -18,3 +18,4 @@ As Linda Richman would say, “Talk among yourselves.”
 * Test suite (specifically core)
 * Release planning and management / using issue milestones and consistent labels
 * Presentation backends (and general approach to creating presentations)
+* Distributing backends (see http://discuss.asciidoctor.org/Asciidoctor-backends-td16.html)
