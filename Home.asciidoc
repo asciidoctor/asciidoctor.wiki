@@ -38,3 +38,7 @@ To see what's new and noteworthy in Asciidoctor, refer to the link:wiki/CHANGELO
 == Administrative
 
 - link:wiki/domain-and-hosting-info[Domain and hosting information] (asciidoctor.org)
+
+== Other lightweight markup
+
+- http://hyperpolyglot.org/lightweight-markup[Lightweight Markup Comparison]
