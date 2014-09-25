@@ -1,0 +1,14 @@
+This page is a working plan for creating an AsciiDoc specification.
+The proposed name for this specification is *UniDoc*.
+
+== Discussions
+
+* https://groups.google.com/forum/#!msg/asciidoc/6yKQeTeM1B4/xVp6jBWXp7QJ
+* http://discuss.asciidoctor.org/Asciidoc-syntax-definition-td1920.html#a2193
+
+== Related specifications
+
+The following specifications may be used as a point of reference.
+
+* http://www.vfmd.org[vanilla-flavored Markdown]
+* http://commonmark.org[http://commonmark.org] (its main shortcoming is that it only provides examples instead of an unambiguous specification of the syntax)
