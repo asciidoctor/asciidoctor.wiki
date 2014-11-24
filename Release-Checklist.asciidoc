@@ -39,6 +39,8 @@ Install the release candidate:
 * set release date in CHANGELOG.adoc
 * put the CHANGELOG from the latest release in CHANGELOG section of the README.adoc
 * update version in man page and regenerate
+* check if there are necessary gem upgrades (e.g., coderay)
+* check if there are updated libraries from CDN (e.g., MathJax, highlight.js, Font Awesome)
 
 == General QA
 
