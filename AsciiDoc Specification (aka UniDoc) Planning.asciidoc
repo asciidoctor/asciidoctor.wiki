@@ -16,3 +16,4 @@ The following specifications may be used as a point of reference.
 == Interested participants
 
 * https://github.com/mojavelinux[Dan Allen] (Asciidoctor Project Lead)
+* https://github.com/rappard[Martin van Rappard]
