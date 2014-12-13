@@ -20,3 +20,4 @@ As Linda Richman would say, “Talk among yourselves.”
 * Presentation backends (and general approach to creating presentations)
 * Distributing backends (see http://discuss.asciidoctor.org/Asciidoctor-backends-td16.html)
 * Document search strategy (ElasticSearch?)
+* Jabber server for hosting an open chat room (recommended: https://prosody.im[Prosody])
