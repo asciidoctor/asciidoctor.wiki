@@ -35,6 +35,10 @@ To see what's new and noteworthy in Asciidoctor, refer to the link:wiki/CHANGELO
 - link:wiki/Research-and-background-resources[Research and background resources]
 - link:wiki/APIs-for-Backend-Templates[APIs for backend templates]
 
+== Projects manteinance
+
+- link:wiki/Coveralls.io-configuration-for-maven-projects[Coveralls.io configuration for maven projects]
+
 == Administrative
 
 - link:wiki/domain-and-hosting-info[Domain and hosting information] (asciidoctor.org)
