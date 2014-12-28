@@ -25,7 +25,9 @@ This completes the first (and complicated) part of the configuration. :+1:
 
 
 == Project configurations
-To send the actual coverage data from Travis builds just follow the steps described on link:coveralls-maven-plugin[https://github.com/trautonen/coveralls-maven-plugin]. In the case of link:https://github.com/asciidoctor/asciidoctor-maven-plugin[asciidoctor-maven-plugin], the Jacoco option has been configured.
+To send the actual coverage data from Travis builds just follow the steps described on link:coveralls-maven-plugin[https://github.com/trautonen/coveralls-maven-plugin]. Just note that the build process is separated to avoid executing tests more than once (see the Travis config in the summary).
+In the case of link:https://github.com/asciidoctor/asciidoctor-maven-plugin[asciidoctor-maven-plugin], the Jacoco option has been configured.
+
 The summary of the changes are:
 
 * Add Jacoco's maven plugin to the project's _pom.xml_ file.
@@ -35,8 +37,12 @@ The summary of the changes are:
 * Add TravisCi's configuration to _.travis.yml_:
 [suorce]
 ----
+install:
+  - mvn test-compile -DskipTests=true -Dmaven.javadoc.skip=true -B -V
+script:
+  - mvn test jacoco:report
 after_success:
-  - mvn clean test jacoco:report coveralls:report
+  - mvn coveralls:report
 ----
 
 
