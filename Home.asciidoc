@@ -31,6 +31,7 @@ To see what's new and noteworthy in Asciidoctor, refer to the link:wiki/CHANGELO
 
 == Development
 
+- link:wiki/Design-Doc:-i18n[Design Doc: i18n]
 - link:wiki/New-syntax-design[New syntax design]
 - link:wiki/Research-and-background-resources[Research and background resources]
 - link:wiki/APIs-for-Backend-Templates[APIs for backend templates]
