@@ -7,7 +7,7 @@ To be able to maintain and publish translations of an AsciiDoc document.
 == Proposed design
 
 An AsciiDoc document consists of structured content that blends prose (paragraphs, titles labels, etc) and objects (images, listings, etc).
-Asciidoctor should provide a mechanism for substituting translations of the prose without impacting or duplicating the content structure.
+Asciidoctor should provide a mechanism for substituting translations of the prose without impacting or duplicating the content structure (“Don't Repeat Yourself”).
 
 The most widely adopted solution to translate (in open source) is the gettext system.
 Using this system, the translation document is a collection of extracted passages from the source (po file), not full standalone document.
