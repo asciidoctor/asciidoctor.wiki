@@ -2,7 +2,7 @@ The web and publishing continue to move forward at a rapid pace, and so must Asc
 While the focus for AsciiDoc will always be on keeping markup to a minimum, new macros are necessary to keep up with the times.
 This page serves as a whiteboard for ideas about new syntax.
 
-== UI button
+== UI button (implemented)
 
 === Purpose
 
@@ -28,7 +28,7 @@ btn:{plus}[]
 
 None
 
-== Menu item
+== Menu item (implemented)
 
 === Purpose
 
@@ -54,7 +54,7 @@ menu:File[New,Message]
 
 https://github.com/asciidoctor/asciidoctor/issues/173[#173]
 
-== Key combination
+== Key combination (implemented)
 
 === Purpose
 
