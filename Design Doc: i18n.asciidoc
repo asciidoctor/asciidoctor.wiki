@@ -27,6 +27,10 @@ A possible strategy for performing the translation is as follows:
 
 A similar procedure could be done for block titles.
 
+The generation of the po files should probably be implemented as a separate tool that uses the Asciidoctor API.
+The translation substitution can be performed by activating the translation TreeProcessor extension and any related extensions.
+Thus, it's probably best to put this code into a dedicated translation tool project named `asciidoctor-translate` or similar.
+
 The proposed strategy is still limited somewhat by the Asciidoctor parser.
 For instance, it's more difficult to access and extract content inside table cells as they aren't represented as cleanly in the AST.
 However, these will improve over time, thus improving the degree to which content can be swapped in the AST.
