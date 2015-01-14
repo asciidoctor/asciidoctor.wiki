@@ -8,10 +8,12 @@ To be able to maintain and publish translations of an AsciiDoc document.
 
 An AsciiDoc document consists of structured content that blends prose (paragraphs, titles labels, etc) and objects (images, listings, etc).
 Asciidoctor should provide a mechanism for substituting translations of the prose without impacting or duplicating the content structure (“Don't Repeat Yourself”).
+It's also important to provide a way to track which parts of a translation need to be updated when the source document changes.
 
 The most widely adopted solution to translate (in open source) is the gettext system.
 Using this system, the translation document is a collection of extracted passages from the source (po file), not full standalone document.
 By using this system, we can leverage existing tooling such as http://zanata.org[Zanata], https://www.transifex.com[Transifex], http://pootle.translatehouse.org[Pootle] or the gettext commandline tools.
+These tools also provide a means of tracking which parts of a translation need updating (with some help from tool generating the translation file).
 
 The translated prose will contain any inline AsciiDoc markup necessary to retain the meaning and semantic styling of the source content.
 Performing inline substitutions of translations is likely too tedious for both the technology and the humans using it.
