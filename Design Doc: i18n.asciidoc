@@ -11,7 +11,7 @@ Asciidoctor should provide a mechanism for substituting translations of the pros
 
 The most widely adopted solution to translate (in open source) is the gettext system.
 Using this system, the translation document is a collection of extracted passages from the source (po file), not full standalone document.
-By using this system, we can leverage existing tooling such as http://zanata.org[Zanata], Transifex[https://www.transifex.com], http://pootle.translatehouse.org[Pootle] or the gettext commandline tools.
+By using this system, we can leverage existing tooling such as http://zanata.org[Zanata], https://www.transifex.com[Transifex], http://pootle.translatehouse.org[Pootle] or the gettext commandline tools.
 
 The translated prose will contain any inline AsciiDoc markup necessary to retain the meaning and semantic styling of the source content.
 Performing inline substitutions of translations is likely too tedious for both the technology and the humans using it.
