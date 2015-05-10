@@ -1,3 +1,7 @@
 Resources for developing a grammar for AsciiDoc.
 
 https://github.com/kernow/shortcode/blob/master/README.md[shortcode] (github.com):: a PEG grammar for parsing Wordpress shortcodes
+
+http://www.cforcoding.com/search/label/markdown[Blog posts by @cletus]:: Excellent blogposts about difficulties with writing proper parser for Markdown, includes PEG and ANTLR.
+
+http://talk.commonmark.org/t/commonmark-formal-grammar/46[CommonMark formal grammar (discussion)]:: Discussion about formal grammar for CommonMark which includes many suggestions useful even for AsciiDoc.
