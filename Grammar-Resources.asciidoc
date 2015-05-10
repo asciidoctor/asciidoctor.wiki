@@ -12,3 +12,5 @@ http://talk.commonmark.org/t/commonmark-formal-grammar/46[CommonMark formal gram
 https://github.com/pegjs/pegjs[PEG.js]:: A PEG parser generator for JavaScript (@jirutka knows the author personally).
 
 https://github.com/kevinmehall/rust-peg[rust-peg]:: A PEG parser generator for Rust.
+
+https://github.com/sirthias/parboiled2[parboiled2]:: A macro-based PEG parser generator written in Scala.
