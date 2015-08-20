@@ -7,10 +7,10 @@ IMPORTANT: This is work in progress
 == General considerations
 
 * I am not considering automatic closing.
-For instance, closing an issue pending 'clarifitation' after some time.
+For instance, closing an issue pending 'clarification' after some time.
 If needed we can deal with long issues on a case by case basis.
 
-== Analysis of labesl currently used in _asciidoctor/asciidoctor_
+== Analysis of labels currently used in _asciidoctor/asciidoctor_
 
 NOTE: The term 'issue' is used as synonymous to 'subject', not as synonymous to problem.
 
@@ -18,7 +18,7 @@ For each label the following properties are defined:
 
 Name:: Name of the label on GitHub
 When to use?:: Description of when the label must be applied. *Those marked with an `?` are pending clarification.*
-Is fundamenteal?:: Whether the label should be used across all projects or not
+Is fundamental?:: Whether the label should be used across all projects or not
 Actions:: How to treat the issue once it's been label
 Notes:: Personal notes for discussion
 
