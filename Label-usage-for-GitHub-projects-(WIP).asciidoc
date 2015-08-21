@@ -1,4 +1,6 @@
 = Label usage for GitHub projects
+:merge-and-close-action: Close once the PR has been merged
+:merge-and-close-types: <<bug>>, <<enhancement>>, <<hackfest>>, <<infrastructure>>, <<design>>
 
 This document describes the set of recommended labels and it's meaning.
 
@@ -29,7 +31,7 @@ Notes:: Personal notes for discussion
 |bug
 |Malfunctions that should be fixed to comply with the expected behavior
 |Yes
-|Closed once the corrections have been merged
+|{merge-and-close-action} (same for {merge-and-close-types})
 |
 
 [[duplicate]]
@@ -43,7 +45,7 @@ Notes:: Personal notes for discussion
 |enhancement
 |Request for improvement: either for a existing feature or a new one
 |Yes
-|same as <<bug>>, <<hackfest>>, <<infrastructure>>, <<design>>
+|{merge-and-close-action} (same for {merge-and-close-types})
 |
 
 [[clarification]]
@@ -69,17 +71,17 @@ Notes:: Personal notes for discussion
 
 [[compliance]]
 |compliance
-| ?
-|
-|
+|Used in the past to track issues with being compliant with AsciiDoc python. No
+|No
+|Applies to asciidoctor (core) project
 |
 
 [[next]]
 |next
-| ?
-|
-|
-|
+|Issues that we want to cover soon but aren't sure where exactly to put them.
+|No
+|To indicate that there is no confirmed release milestone
+|I think we could skip this one, unless what we want to point out that the issue has higher priority than others and should be included in the following milestone. But still, in that case we can use milestones.
 
 [[documentation]]
 |documentation
@@ -111,23 +113,23 @@ Notes:: Personal notes for discussion
 
 [[withdrawn]]
 |withdrawn
-| ?
-|
-|
-|
+|Skipped issue (similiar to <<wontfix>>)
+|No
+|same as <<wonfix>>
+|We can just use <<wontfix>>. We could just use one of them
 
 [[blocker]]
 |blocker
-| ?
+|Issues or features that are required for a release
+|Yes
+|{merge-and-close-action} (same for {merge-and-close-types})
 |
-|
-|Should we keep this? I don't think it makes much sense given the maturity of the project
 
 [[hackfest]]
 |hackfest
 |Requires a complex solution
 |No
-|same as <<bug>>, <<enhancement>>, <<infrastructure>>, <<design>>
+|{merge-and-close-action} (same for {merge-and-close-types})
 |Consider adding `newcomer friendly` as counterpart to this instead of `help wanted`. I like more how it sound (idea taken from the jruby-gradle-plugin).
 
 [[featured]]
@@ -153,16 +155,16 @@ Notes:: Personal notes for discussion
 
 [[unknown]]
 |unknown
-| ?
+|To mark an issue as something to look into further
+|No
 |
-|
-|
+| I think we can skip this one, while investigating we can just mark an issue without labels (in fact, there are 0 issues in asciidoctor project
 
 [[infrastructure]]
 |infrastructure
 |Related to infrastructure: CI, building, releasing, etc.
 |Yes
-|same as <<bug>>, <<enhancement>>, <<hackfest>>, <<design>>
+|{merge-and-close-action} (same for {merge-and-close-types})
 |Not very used, but imo fundamental
 
 [[design]]
@@ -170,7 +172,8 @@ Notes:: Personal notes for discussion
 |Solution requires a deep analysis of alternatives
 |No
 |
-|same as <<bug>>, <<enhancement>>, <<hackfest>>, <<infrastructure>>
+|{merge-and-close-action} (same for {merge-and-close-types})
+|
 
 |===
 
