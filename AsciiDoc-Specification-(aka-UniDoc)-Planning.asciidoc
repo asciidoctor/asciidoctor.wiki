@@ -23,4 +23,4 @@ The following specifications may be used as a point of reference.
 * https://github.com/rappard[Martin van Rappard]
 * https://github.com/jirutjak[Jakub Jirutka]
 * https://github.com/sdaschner[Sebastian Daschner]
-* github.com/psuzzi[Patrik Suzzi]
+* https://github.com/psuzzi[Patrik Suzzi]
