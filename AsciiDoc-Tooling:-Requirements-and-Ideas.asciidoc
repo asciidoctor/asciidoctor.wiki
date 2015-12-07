@@ -1,0 +1,18 @@
+This page captures requirements and ideas for AsciiDoc tool creators.
+We believe writers deserve the power of IDEs too.
+
+== Write Assist
+
+* Outline view (sections, list of images, list of tables)
+  ** Navigate on click
+  ** Drag & drop reordering
+* Live preview with sync scroll
+* Autocomplete attribute references
+* Refactoring
+  ** xrefs
+  ** attribute names
+* ...
+
+== References
+
+* http://wolandscat.net/2015/09/11/goodbye-to-adobe-framemaker-hello-asciidoctor/[Goodbye Adobe Framemaker, Hello Asciidoctor]
