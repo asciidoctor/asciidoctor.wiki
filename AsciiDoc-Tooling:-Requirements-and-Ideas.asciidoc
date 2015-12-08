@@ -14,6 +14,8 @@ We believe writers deserve the power of IDEs too.
 * Validation
 * ...
 
+For more ideas, see http://discuss.asciidoctor.org/Ideas-for-an-Asciidoctor-Editor-IDE-td3542.html.
+
 == References
 
 * http://wolandscat.net/2015/09/11/goodbye-to-adobe-framemaker-hello-asciidoctor/[Goodbye Adobe Framemaker, Hello Asciidoctor]
