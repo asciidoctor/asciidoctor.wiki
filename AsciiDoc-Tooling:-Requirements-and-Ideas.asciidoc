@@ -1,5 +1,11 @@
 This page captures requirements and ideas for AsciiDoc tool creators.
 We believe writers deserve the power of IDEs too.
+But to achieve that goal, we need to start by answering a very fundamental question:
+
+> What do you need it to do?
+
+Only when a tool's function matches with a writer's need does it become useful to the writer...and a useful tool.
+This page tries to capture those needs.
 
 == Write Assist
 
