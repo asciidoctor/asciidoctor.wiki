@@ -16,6 +16,7 @@ The following specifications may be used as a point of reference.
 
 * http://www.vfmd.org[vanilla-flavored Markdown]
 * http://commonmark.org[http://commonmark.org] (its main shortcoming is that it only provides examples instead of an unambiguous specification of the syntax)
+* https://leanpub.com/markua[Markua] (Leanpub)
 
 == Interested participants
 
