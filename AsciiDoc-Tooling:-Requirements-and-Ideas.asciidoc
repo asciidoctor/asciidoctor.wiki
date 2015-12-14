@@ -12,6 +12,7 @@ This page tries to capture those needs.
 * Outline view (sections, list of images, list of tables)
   ** Navigate on click
   ** Drag & drop reordering
+* Code folding (visually fold sections and blocks)
 * List of document-wide attributes
 * List of cross references (destinations and references to them)
 * Live preview with sync scroll
