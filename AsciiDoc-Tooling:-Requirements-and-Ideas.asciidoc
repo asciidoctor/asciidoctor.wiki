@@ -13,14 +13,22 @@ This page tries to capture those needs.
   ** Navigate on click
   ** Drag & drop reordering
 * Code folding (visually fold sections and blocks)
-* List of document-wide attributes
-* List of cross references (destinations and references to them)
+* List of document-wide attributes in a view
+* List of cross references (destinations and references to them) in a view
 * Live preview with sync scroll
-* Autocomplete attribute references
+* Auto-complete syntax (e.g., an inline macro)
+* Auto-complete attribute references
 * Refactoring
   ** xrefs
   ** attribute names
+* Navigation
+  ** Ctrl+Click (or F3) to jump from xref to destination
+* Find usages of current file (Ctrl+Shift+G)
+* Keyboard shortcuts (e.g., bold text)
 * Validation
+  ** Violation report in Problems view
+  ** Underline inline errors, warnings
+  ** Errors, warnings and hints in gutter
 * ...
 
 For more ideas, see http://discuss.asciidoctor.org/Ideas-for-an-Asciidoctor-Editor-IDE-td3542.html.
