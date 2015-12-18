@@ -35,6 +35,7 @@ For more ideas, see http://discuss.asciidoctor.org/Ideas-for-an-Asciidoctor-Edit
 
 == Workflow
 
+* Click to convert between formats (inbound and outbound AsciiDoc)
 * Workbook / workspace that can be cloned as a new project for filling in responses and subsequent revisions
 
 == References
