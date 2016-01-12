@@ -22,7 +22,7 @@ The following specifications may be used as a point of reference.
 
 * forward slashes for italic `/italic/` (constrained), `//i//talic` (unconstrained)
 
-For more ideas, see the [unidoc](https://github.com/asciidoctor/asciidoctor/labels/unidoc) label in the Asciidoctor issue tracker.
+For more ideas, see the https://github.com/asciidoctor/asciidoctor/labels/unidoc[unidoc] label in the Asciidoctor issue tracker.
 
 == Interested participants
 
