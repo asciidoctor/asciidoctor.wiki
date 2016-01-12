@@ -18,6 +18,12 @@ The following specifications may be used as a point of reference.
 * http://commonmark.org[http://commonmark.org] (its main shortcoming is that it only provides examples instead of an unambiguous specification of the syntax)
 * https://leanpub.com/markua[Markua] (Leanpub)
 
+== Change requests to consider
+
+* forward slashes for italic `/italic/` (constrained), `//i//talic` (unconstrained)
+
+For more ideas, see the [unidoc](https://github.com/asciidoctor/asciidoctor/labels/unidoc) label in the Asciidoctor issue tracker.
+
 == Interested participants
 
 * https://github.com/mojavelinux[Dan Allen] (Asciidoctor Project Lead)
