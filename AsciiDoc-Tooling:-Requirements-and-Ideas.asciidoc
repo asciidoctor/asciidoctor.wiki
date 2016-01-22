@@ -7,7 +7,7 @@ But to achieve that goal, we need to start by answering a very fundamental quest
 Only when a tool's function matches with a writer's need does it become useful to the writer...and a useful tool.
 This page tries to capture those needs.
 
-== Write Assist
+== Write Assistance
 
 * Outline view (sections, list of images, list of tables)
   ** Navigate on click
