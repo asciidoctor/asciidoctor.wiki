@@ -21,15 +21,25 @@ This page tries to capture those needs.
 * Refactoring
   ** xrefs
   ** attribute names
+  ** file names
+  ** move selected text to a new file and replace with an include:: to it
+* Reformat (Alt+Shift+F)
+** Changes all headings to == style
+** Removes unnecessary blank lines
+** 1 sentence per line
+** Each table cell on a separate line, blank line between rows
 * Navigation
   ** Ctrl+Click (or F3) to jump from xref to destination
 * Find usages of current file (Ctrl+Shift+G)
 * Keyboard shortcuts (e.g., bold text)
+* Button for comment/uncomment selected lines
 * Validation
   ** Violation report in Problems view
   ** Underline inline errors, warnings
   ** Errors, warnings and hints in gutter
-* ...
+* Spelling
+** Works offline
+** Ignores labels
 
 For more ideas, see http://discuss.asciidoctor.org/Ideas-for-an-Asciidoctor-Editor-IDE-td3542.html.
 
