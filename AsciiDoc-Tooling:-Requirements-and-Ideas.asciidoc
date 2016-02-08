@@ -51,4 +51,5 @@ For more ideas, see http://discuss.asciidoctor.org/Ideas-for-an-Asciidoctor-Edit
 == References
 
 * http://wolandscat.net/2015/09/11/goodbye-to-adobe-framemaker-hello-asciidoctor/[Goodbye Adobe Framemaker, Hello Asciidoctor]
+* http://wolandscat.net/2015/10/28/an-asciidoctor-ide-wish-list/[An Asciidoctor IDE wishlist]
 * https://wiki.eclipse.org/Mylyn/WikiText/AsciiDoc[AsciiDoc support in Eclipse (Mylyn WikiText)]
