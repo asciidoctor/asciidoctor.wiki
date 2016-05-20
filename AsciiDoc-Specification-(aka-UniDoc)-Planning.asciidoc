@@ -31,3 +31,4 @@ For more ideas, see the https://github.com/asciidoctor/asciidoctor/labels/unidoc
 * https://github.com/jirutjak[Jakub Jirutka]
 * https://github.com/sdaschner[Sebastian Daschner]
 * https://github.com/psuzzi[Patrik Suzzi]
+* https://github.com/SuperMMX[Xuan MA]
