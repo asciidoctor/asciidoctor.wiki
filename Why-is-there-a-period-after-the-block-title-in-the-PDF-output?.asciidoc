@@ -1,1 +1,20 @@
-s
+
+We can configure the way the caption is presented in latex with the https://www.ctan.org/pkg/caption[package caption]. The _period_ is configured with the option `textformat`:
+
+With the option
+
+    textformat=<<text format name>>
+
+you specify how the caption text will be typeset. There are two standard caption text formats:
+
+|====
+m|empty  |The caption text will be suppressed.
+m|simple |The caption text will be typeset as it is.
+m|period |The caption text will be followed by a period.
+|====
+
+To configure a caption without a period at the end, you should configure your latex file with:
+
+----
+\usepackage[textformat=simple]{caption}
+----
