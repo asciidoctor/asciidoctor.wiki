@@ -2,7 +2,7 @@ Welcome to the wiki for http://asciidoctor.org[Asciidoctor]!
 
 If there's a page missing from the lists below, look for it in the link:wiki/_pages[index of pages].
 
-To see what's new and noteworthy in Asciidoctor, refer to the link:wiki/CHANGELOG[CHANGELOG].
+To see what's new and noteworthy in Asciidoctor, refer to the https://github.com/asciidoctor/asciidoctor/blob/master/CHANGELOG.adoc[CHANGELOG].
 
 == Toolchain integrations
 
