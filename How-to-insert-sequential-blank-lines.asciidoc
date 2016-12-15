@@ -13,7 +13,7 @@ You might assume, then, that you can create sequential line breaks using the lin
 
 However, the plus signs get carried over to the output. Why does that happen?
 
-While it's true that a space followed by a plus at the end of the line marks a hard line break, that gets superseded by the rule that a space at the beginning of creates a literal paragraph. Literal paragraphs and blocks don't get the hard line break substitution, which explains why the + remains in the output.
+While it's true that a space followed by a plus at the end of the line marks a hard line break, that gets superseded by the rule that a space at the beginning of the line creates a literal paragraph. Literal paragraphs and blocks don't get the hard line break substitution, which explains why the + remains in the output.
 
 == Attributes to the rescue!
 
