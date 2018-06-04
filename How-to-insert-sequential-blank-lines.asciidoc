@@ -89,17 +89,17 @@ That gives you exactly the output you want:
 <br></p></div>
 ----
 
-== Defining a blank line alias
+== Defining a blank line (bl) alias
 
 If you want to make the source more semantic, you can define an attribute to serve as an alias for a blank line:
 
- :blank: pass:[ +]
+ :bl: pass:[ +]
 
 Now you can type:
 
 ----
-{blank}
-{blank}
+{bl}
+{bl}
 ----
 
 Voila! You get the same output as when using `{empty} +`.
