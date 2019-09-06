@@ -2,7 +2,7 @@ This page is the design documentation for internationalization (i18n) support in
 
 == Purpose
 
-To be able to maintain and publish translations of an AsciiDoc document.
+To be able to maintain and publish translations of an AsciiDoc document in a way similar to what is actually done by the https://www.po4a.org[po4a] tool.
 
 == Proposed design
 
@@ -22,7 +22,7 @@ A possible strategy for performing the translation is as follows:
 
 * Load the AsciiDoc content into a tree structure (AST)
 * Extract all paragraph blocks and write the content to a po file for the target language
-* Translate the paragraph content in the po file
+* Translate the paragraph content in the po file, handling all .po format options, especially fuzzy and comment entries
 * Load the AsciiDoc content into a tree structure again
 * Use a TreeProcessor to swap in the translation for each paragraph read from the po file
 * Convert the document to the target format (e.g., HTML5)
