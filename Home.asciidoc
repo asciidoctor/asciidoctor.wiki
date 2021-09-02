@@ -9,7 +9,6 @@ To see what's new and noteworthy in Asciidoctor, refer to the https://github.com
 - link:wiki/Convert-Asciidoc-to-Docbook-for-use-with-Publican[Convert AsciiDoc to DocBook for use with Publican]
 - link:wiki/Create-Publican-compatible-front-and-back-matter-in-AsciiDoc[Create Publican-compatible front and back matter in AsciiDoc]
 - https://community.jboss.org/wiki/TheHolyGrailAsciiDocOnGitHubToDocBookTrain[The Holy Grail: AsciiDoc on GitHub Wiki to DocBook Toolchain]
-- https://gist.github.com/mojavelinux/4708592[A script for converting Textile to AsciiDoc]
 - link:wiki/Why-is-there-a-period-after-the-block-title-in-the-PDF-output%3F[Why is there a period after the block title in the PDF output?]
 - link:wiki/How-to-hide-the-URL-for-a-link-in-the-PDF-output[How to hide the URL for a link in the PDF output]
 - link:wiki/Does-Asciidoctor-support-AsciiDoc-.conf-files%3F[Does Asciidoctor support AsciiDoc .conf files?]
