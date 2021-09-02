@@ -11,7 +11,7 @@ To see what's new and noteworthy in Asciidoctor, refer to the https://github.com
 - https://community.jboss.org/wiki/TheHolyGrailAsciiDocOnGitHubToDocBookTrain[The Holy Grail: AsciiDoc on GitHub Wiki to DocBook Toolchain]
 - link:wiki/Why-is-there-a-period-after-the-block-title-in-the-PDF-output%3F[Why is there a period after the block title in the PDF output?]
 - link:wiki/How-to-hide-the-URL-for-a-link-in-the-PDF-output[How to hide the URL for a link in the PDF output]
-- link:wiki/Does-Asciidoctor-support-AsciiDoc-.conf-files%3F[Does Asciidoctor support AsciiDoc .conf files?]
+- link:wiki/Does-Asciidoctor-support-AsciiDoc-.conf-files%3F[Does Asciidoctor support AsciiDoc.py .conf files?]
 
 == Tips and tricks
 
