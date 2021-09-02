@@ -35,10 +35,6 @@ To see what's new and noteworthy in Asciidoctor, refer to the https://github.com
 
 - link:wiki/Coveralls.io-configuration-for-maven-projects[Coveralls.io configuration for maven projects]
 
-== Administrative
-
-- link:wiki/domain-and-hosting-info[Domain and hosting information] (asciidoctor.org)
-
 == Other lightweight markup
 
 - http://hyperpolyglot.org/lightweight-markup[Lightweight Markup Comparison]
