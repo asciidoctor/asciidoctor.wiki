@@ -22,7 +22,6 @@ To see what's new and noteworthy in Asciidoctor, refer to the https://github.com
 - link:wiki/Enabling-the-caption-for-a-block-with-no-title[Enabling the caption for a block with no title]
 - link:wiki/How-to-prevent-URLs-containing-formatting-characters-from-getting-mangled[How to prevent URLs containing formatting characters from getting mangled]
 - link:wiki/How-to-link-to-a-relative-AsciiDoc-document[How to link to a relative AsciiDoc document] (so it resolves on GitHub and in the generated documentation)
-- http://www.htmlgoodies.com/html5/client/how-to-embed-video-using-html5.html[How to embed video in HTML 5]
 
 == Development
 
