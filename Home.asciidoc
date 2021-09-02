@@ -17,7 +17,6 @@ To see what's new and noteworthy in Asciidoctor, refer to the https://github.com
 
 - link:wiki/How-to-insert-sequential-blank-lines[How to insert sequential blank lines]
 - link:wiki/How-to-set-the-background-color-of-a-table-cell[How to set the background color of a table cell]
-- https://coderwall.com/p/ams5ga[AsciiDoc source code block shorthand]
 - link:wiki/Enabling-the-caption-for-a-block-with-no-title[Enabling the caption for a block with no title]
 - link:wiki/How-to-prevent-URLs-containing-formatting-characters-from-getting-mangled[How to prevent URLs containing formatting characters from getting mangled]
 
