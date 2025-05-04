@@ -1,35 +1,3 @@
 Welcome to the wiki for http://asciidoctor.org[Asciidoctor]!
 
-If there's a page missing from the lists below, look for it in the link:wiki/_pages[index of pages].
-
 To see what's new and noteworthy in Asciidoctor, refer to the https://github.com/asciidoctor/asciidoctor/blob/master/CHANGELOG.adoc[CHANGELOG].
-
-== Toolchain integrations
-
-- link:wiki/Convert-Asciidoc-to-Docbook-for-use-with-Publican[Convert AsciiDoc to DocBook for use with Publican]
-- link:wiki/Create-Publican-compatible-front-and-back-matter-in-AsciiDoc[Create Publican-compatible front and back matter in AsciiDoc]
-- https://community.jboss.org/wiki/TheHolyGrailAsciiDocOnGitHubToDocBookTrain[The Holy Grail: AsciiDoc on GitHub Wiki to DocBook Toolchain]
-- link:wiki/Why-is-there-a-period-after-the-block-title-in-the-PDF-output%3F[Why is there a period after the block title in the PDF output?]
-- link:wiki/How-to-hide-the-URL-for-a-link-in-the-PDF-output[How to hide the URL for a link in the PDF output]
-- link:wiki/Does-Asciidoctor-support-AsciiDoc-.conf-files%3F[Does Asciidoctor support AsciiDoc.py .conf files?]
-
-== Tips and tricks
-
-- link:wiki/How-to-insert-sequential-blank-lines[How to insert sequential blank lines]
-- link:wiki/Enabling-the-caption-for-a-block-with-no-title[Enabling the caption for a block with no title]
-- link:wiki/How-to-prevent-URLs-containing-formatting-characters-from-getting-mangled[How to prevent URLs containing formatting characters from getting mangled]
-
-== Development
-
-- link:wiki/Design-Doc:-i18n[Design Doc: i18n]
-- link:wiki/New-syntax-design[New syntax design]
-- link:wiki/Research-and-background-resources[Research and background resources]
-- link:wiki/APIs-for-Backend-Templates[APIs for backend templates]
-
-== Projects manteinance
-
-- link:wiki/Coveralls.io-configuration-for-maven-projects[Coveralls.io configuration for maven projects]
-
-== Other lightweight markup
-
-- http://hyperpolyglot.org/lightweight-markup[Lightweight Markup Comparison]
