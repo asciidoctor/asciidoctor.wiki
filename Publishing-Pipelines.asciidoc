@@ -1,7 +1,0 @@
-Documentation and articles about publishing pipelines.
-
-http://awestruct.org/auto-deploy-to-github-pages[Automatic deployment of an Awestruct site to GitHub pages] (awestruct.org)::
-A guide that walks you through the steps of publishing a website that is built using Awestruct to GitHub Pages from Travis CI, automatically!
-
-http://blog.codeship.io/2014/02/04/continuous-deployment-static-pages-amazon-s3.html[How we use Middleman and Codeship to deploy our Documentation to Amazon S3] (codeship.io)::
-Details of how Codeship implemented its docs and where they deploy them.
