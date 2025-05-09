@@ -1,3 +1,0 @@
-Reading tools.
-
-http://readk.it[Readk.it] (readk.it):: A responsive EPUB reading system taking advantage of the abilities of modern web browsers to allow an attractive reading experience on all manner of devices. 
